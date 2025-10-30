@@ -1,0 +1,8 @@
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.csproj.AssemblyReference.cache
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.AssemblyInfoInputs.cache
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.AssemblyInfo.cs
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.csproj.CoreCompileInputs.cache
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.MvcApplicationPartsAssemblyInfo.cs
+C:\Proyectos\API_Nominativa\ProyectoNominaSln\ProyectoNomina\obj\Debug\net9.0\ProyectoNomina.MvcApplicationPartsAssemblyInfo.cache

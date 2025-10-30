@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\mapper\\empleadosmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\mapper\\empleadosmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\repositorio\\empleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\repositorio\\empleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\modelos\\dtos\\empleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\modelos\\dtos\\empleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\modelos\\dtos\\crearempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\modelos\\dtos\\crearempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\modelos\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\modelos\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\repositorio\\irepositorio\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\repositorio\\irepositorio\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|c:\\proyectos\\api_nominativa\\proyectonominasln\\proyectonomina\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8F68519-D685-4269-9325-2D2DD45248A8}|ProyectoNomina\\ProyectoNomina.csproj|solutionrelative:proyectonomina\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\appsettings.json",
+              "RelativeDocumentMoniker": "ProyectoNomina\\appsettings.json",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\appsettings.json",
+              "RelativeToolTip": "ProyectoNomina\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T12:11:04.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmpleadoRepositorio.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Repositorio\\IRepositorio\\IEmpleadoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Repositorio\\IRepositorio\\IEmpleadoRepositorio.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Repositorio\\IRepositorio\\IEmpleadoRepositorio.cs",
+              "RelativeToolTip": "ProyectoNomina\\Repositorio\\IRepositorio\\IEmpleadoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:10:19.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpleadoRepositorio.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Repositorio\\EmpleadoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Repositorio\\EmpleadoRepositorio.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Repositorio\\EmpleadoRepositorio.cs",
+              "RelativeToolTip": "ProyectoNomina\\Repositorio\\EmpleadoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:10:04.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Modelos\\Dtos\\EmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Modelos\\Dtos\\EmpleadoDTO.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Modelos\\Dtos\\EmpleadoDTO.cs",
+              "RelativeToolTip": "ProyectoNomina\\Modelos\\Dtos\\EmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:09:07.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrearEmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Modelos\\Dtos\\CrearEmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Modelos\\Dtos\\CrearEmpleadoDTO.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Modelos\\Dtos\\CrearEmpleadoDTO.cs",
+              "RelativeToolTip": "ProyectoNomina\\Modelos\\Dtos\\CrearEmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:08:41.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Modelos\\Empleado.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Modelos\\Empleado.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Modelos\\Empleado.cs",
+              "RelativeToolTip": "ProyectoNomina\\Modelos\\Empleado.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:08:05.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpleadosMapper.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Mapper\\EmpleadosMapper.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Mapper\\EmpleadosMapper.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Mapper\\EmpleadosMapper.cs",
+              "RelativeToolTip": "ProyectoNomina\\Mapper\\EmpleadosMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:07:12.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "ProyectoNomina\\Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:06:37.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpleadosController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Controllers\\EmpleadosController.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Controllers\\EmpleadosController.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Controllers\\EmpleadosController.cs",
+              "RelativeToolTip": "ProyectoNomina\\Controllers\\EmpleadosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:05:46.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Program.cs",
+              "RelativeDocumentMoniker": "ProyectoNomina\\Program.cs",
+              "ToolTip": "C:\\Proyectos\\API_Nominativa\\ProyectoNominaSln\\ProyectoNomina\\Program.cs",
+              "RelativeToolTip": "ProyectoNomina\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAEwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:04:42.734Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

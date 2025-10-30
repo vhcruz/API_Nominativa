@@ -1,0 +1,6 @@
+@NominativaProject_HostAddress = http://localhost:5027
+
+GET {{NominativaProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
